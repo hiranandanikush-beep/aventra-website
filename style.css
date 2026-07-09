@@ -1,0 +1,509 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,Helvetica,sans-serif;
+}
+
+.navbar{
+
+padding:18px 0;
+
+background:#002147 !important;
+
+}
+
+.navbar-brand{
+
+font-size:30px;
+
+color:#FFD700 !important;
+
+}
+
+.nav-link{
+
+color:white !important;
+
+margin-left:20px;
+
+font-weight:500;
+
+}
+
+.nav-link:hover{
+
+color:#FFD700 !important;
+
+}
+
+.hero{
+
+height:100vh;
+
+background:url("https://images.unsplash.com/photo-1578575437130-527eed3abbec?q=80&w=1920") center center/cover;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+}
+
+.overlay{
+
+background:rgba(0,0,0,.55);
+
+padding:60px;
+
+text-align:center;
+
+border-radius:15px;
+
+}
+
+.overlay h1{
+
+color:white;
+
+font-size:65px;
+
+font-weight:bold;
+
+}
+
+.overlay p{
+
+color:white;
+
+font-size:28px;
+
+margin:20px 0;
+
+}
+
+.btn{
+
+padding:15px 35px;
+
+font-size:20px;
+
+}
+/* ===========================
+   Services Section
+=========================== */
+
+.services{
+
+background:#f8f9fa;
+
+padding:90px 0;
+
+}
+
+.service-card{
+
+background:#fff;
+
+padding:40px;
+
+text-align:center;
+
+border-radius:15px;
+
+transition:.4s;
+
+box-shadow:0 10px 25px rgba(0,0,0,.08);
+
+height:100%;
+
+}
+
+.service-card:hover{
+
+transform:translateY(-10px);
+
+}
+
+.icon{
+
+font-size:55px;
+
+margin-bottom:20px;
+
+}
+
+.service-card h4{
+
+font-weight:bold;
+
+color:#002147;
+
+margin-bottom:15px;
+
+}
+
+.service-card p{
+
+color:#666;
+
+line-height:28px;
+
+}
+/* ===========================
+   Products Section
+=========================== */
+
+.products{
+
+padding:90px 0;
+
+background:white;
+
+}
+
+.product-card{
+
+background:#fff;
+
+border-radius:15px;
+
+overflow:hidden;
+
+text-align:center;
+
+box-shadow:0 10px 25px rgba(0,0,0,.1);
+
+transition:.4s;
+
+height:100%;
+
+}
+
+.product-card:hover{
+
+transform:translateY(-10px);
+
+}
+
+.product-card img{
+
+width:100%;
+
+height:240px;
+
+object-fit:cover;
+
+}
+
+.product-card h4{
+
+margin-top:20px;
+
+color:#002147;
+
+font-weight:bold;
+
+}
+
+.product-card p{
+
+padding:0 20px;
+
+color:#666;
+
+}
+
+.product-card .btn{
+
+margin:20px;
+
+}
+/* WHY CHOOSE US */
+
+.why-us{
+
+background:#002147;
+
+padding:120px 0 90px;
+
+}
+
+.why-us h2{
+
+color:white;
+
+}
+
+.why-us p{
+
+color:#ddd;
+
+}
+
+.why-card{
+
+background:white;
+
+padding:40px;
+
+border-radius:15px;
+
+text-align:center;
+
+transition:.4s;
+
+height:100%;
+
+}
+
+.why-card:hover{
+
+transform:translateY(-10px);
+
+}
+
+.why-card h1{
+
+font-size:60px;
+
+}
+
+.why-card h4{
+
+margin:20px 0;
+
+color:#002147;
+
+font-weight:bold;
+
+}
+/* ==========================
+   Statistics Section
+========================== */
+
+.stats{
+
+background:#ffc107;
+
+padding:80px 0;
+
+}
+
+.stat-box{
+
+text-align:center;
+
+}
+
+.stat-box h2{
+
+font-size:60px;
+
+font-weight:bold;
+
+color:#002147;
+
+}
+
+.stat-box p{
+
+font-size:20px;
+
+font-weight:600;
+
+color:#222;
+
+}
+.why-card h1{
+
+font-size:60px;
+
+margin-bottom:20px;
+
+display:block;
+
+}
+/* Contact */
+
+.contact{
+
+padding:100px 0;
+
+background:#f8f9fa;
+
+}
+
+.contact-box{
+
+background:#002147;
+
+padding:40px;
+
+border-radius:15px;
+
+color:white;
+
+height:100%;
+
+}
+
+.contact-box h3{
+
+margin-bottom:25px;
+
+}
+
+.contact-box p{
+
+font-size:18px;
+
+margin-bottom:18px;
+
+}
+
+.form-control{
+
+padding:15px;
+
+}
+/* GLOBAL */
+
+.global{
+
+padding:100px 0;
+
+background:white;
+
+}
+
+.feature-box{
+
+background:#f8f9fa;
+
+padding:20px;
+
+margin-bottom:20px;
+
+border-left:5px solid #ffc107;
+
+border-radius:10px;
+
+transition:.3s;
+
+}
+
+.feature-box:hover{
+
+transform:translateX(10px);
+
+box-shadow:0 10px 25px rgba(0,0,0,.1);
+
+}
+/* PROCESS */
+
+.process{
+
+padding:100px 0;
+
+background:#f8f9fa;
+
+}
+
+.process-card{
+
+background:white;
+
+padding:40px 25px;
+
+text-align:center;
+
+border-radius:15px;
+
+box-shadow:0 10px 20px rgba(0,0,0,.08);
+
+transition:.4s;
+
+height:100%;
+
+}
+
+.process-card:hover{
+
+transform:translateY(-10px);
+
+}
+
+.number{
+
+width:70px;
+
+height:70px;
+
+background:#ffc107;
+
+color:#002147;
+
+font-size:30px;
+
+font-weight:bold;
+
+border-radius:50%;
+
+display:flex;
+
+align-items:center;
+
+justify-content:center;
+
+margin:auto;
+
+margin-bottom:20px;
+
+}
+/* CERTIFICATES */
+
+.certificates{
+
+padding:100px 0;
+
+background:white;
+
+}
+
+.certificate-card{
+
+padding:40px;
+
+background:#fff;
+
+text-align:center;
+
+border-radius:15px;
+
+box-shadow:0 10px 25px rgba(0,0,0,.08);
+
+transition:.4s;
+
+height:100%;
+
+}
+
+.certificate-card:hover{
+
+background:#002147;
+
+color:white;
+
+transform:translateY(-10px);
+
+}
+
+.certificate-card h1{
+
+font-size:60px;
+
+margin-bottom:20px;
+
+}
